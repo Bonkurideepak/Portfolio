@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonkuri Deepak - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        .resume-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        .header h2 {
+            font-size: 1.5em;
+            color: #3498db;
+            margin-bottom: 15px;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 0.95em;
+        }
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        .section {
+            margin-bottom: 35px;
+        }
+        .section h3 {
+            font-size: 1.4em;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+        .section p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .skill-category {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 3px solid #3498db;
+        }
+        .skill-category h4 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+        .skill-category ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .skill-category li {
+            color: #555;
+            padding: 3px 0;
+        }
+        .skill-category li:before {
+            content: "▹ ";
+            color: #3498db;
+            font-weight: bold;
+        }
+        .project {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 5px;
+            border-left: 3px solid #3498db;
+        }
+        .project h4 {
+            color: #2c3e50;
+            font-size: 1.2em;
+            margin-bottom: 8px;
+        }
+        .project p {
+            color: #555;
+            margin-bottom: 10px;
+        }
+        .project .tech-stack {
+            color: #3498db;
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+                padding: 40px;
+            }
+        }
+        @media (max-width: 768px) {
+            .resume-container {
+                padding: 30px;
+            }
+            .header h1 {
+                font-size: 2em;
+            }
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <div class="header">
+            <h1>BONKURI DEEPAK</h1>
+            <h2>Full-Stack Developer</h2>
+            <div class="contact-info">
+                <span>📧 <a href="mailto:deepak@example.com">deepak@example.com</a></span>
+                <span>🔗 <a href="https://github.com/bonkurideepak" target="_blank">GitHub</a></span>
+                <span>💼 <a href="https://linkedin.com/in/bonkurideepak" target="_blank">LinkedIn</a></span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>PROFESSIONAL SUMMARY</h3>
+            <p>
+                Passionate Full-Stack Developer with expertise in building scalable web applications using modern technologies. 
+                Specialized in Java ecosystem, database management, and creating intuitive user interfaces. 
+                Committed to writing clean, efficient code and delivering high-quality solutions that solve real-world problems.
+            </p>
+        </div>
+
+        <div class="section">
+            <h3>TECHNICAL SKILLS</h3>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Programming</h4>
+                    <ul>
+                        <li>Java</li>
+                        <li>Advance Java</li>
+                        <li>Hibernate</li>
+                        <li>JDBC</li>
+                        <li>Collection Frameworks</li>
+                        <li>Exception Handling</li>
+                        <li>OOPs</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Web</h4>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Data Base</h4>
+                    <ul>
+                        <li>MYSQL</li>
+                        <li>Joins</li>
+                        <li>CRUD Operations</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Tools</h4>
+                    <ul>
+                        <li>Git</li>
+                        <li>VS Code</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>FEATURED PROJECTS</h3>
+            
+            <div class="project">
+                <h4>E-Commerce Platform</h4>
+                <p>
+                    Developed a full-featured online shopping platform with user authentication, product management, 
+                    shopping cart functionality, and secure payment processing. Implemented RESTful APIs and database 
+                    optimization for handling large-scale transactions.
+                </p>
+                <p class="tech-stack">Tech Stack: Java, Hibernate, MySQL, HTML/CSS, JavaScript</p>
+            </div>
+
+            <div class="project">
+                <h4>Task Management System</h4>
+                <p>
+                    Built a collaborative task management application enabling teams to organize projects, 
+                    assign tasks, track progress, and meet deadlines efficiently. Features include real-time 
+                    updates, priority management, and detailed reporting.
+                </p>
+                <p class="tech-stack">Tech Stack: Advanced Java, JDBC, SQL, JavaScript</p>
+            </div>
+
+            <div class="project">
+                <h4>Blog Platform</h4>
+                <p>
+                    Created a dynamic blogging platform with rich text editing, category management, 
+                    user comments, and social sharing capabilities. Implemented secure authentication 
+                    and role-based access control.
+                </p>
+                <p class="tech-stack">Tech Stack: Java, Hibernate, MySQL, HTML/CSS</p>
+            </div>
+
+            <div class="project">
+                <h4>Inventory Management System</h4>
+                <p>
+                    Designed and developed an enterprise inventory system for tracking products, 
+                    managing stock levels, generating reports, and automating reorder processes. 
+                    Optimized database queries for improved performance.
+                </p>
+                <p class="tech-stack">Tech Stack: Java, JDBC, SQL, OOP</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>CORE COMPETENCIES</h3>
+            <p>
+                • Object-Oriented Programming & Design Patterns<br>
+                • Database Design & SQL Query Optimization<br>
+                • RESTful API Development & Integration<br>
+                • Version Control with Git & Collaborative Development<br>
+                • Problem Solving & Analytical Thinking<br>
+                • Agile Development & Team Collaboration<br>
+                • Code Review & Quality Assurance<br>
+                • Continuous Learning & Technology Adaptation
+            </p>
+        </div>
+
+        <div class="section">
+            <h3>EDUCATION & CERTIFICATIONS</h3>
+            <p>
+                <strong>Bachelor's Degree in Computer Science</strong><br>
+                Focus on Software Engineering, Database Systems, and Web Technologies
+            </p>
+            <p style="margin-top: 15px;">
+                <strong>Professional Certifications:</strong><br>
+                • Java Programming Certification<br>
+                • Database Management & SQL<br>
+                • Web Development Fundamentals
+            </p>
+        </div>
+    </div>
+</body>
+</html>
